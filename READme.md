@@ -1,7 +1,4 @@
-# Amazon Sales Analysis | MySQL + Power BI Project
-
-**Author:** [Mansi Mittal]  
-**Date:** [22 June 2025]
+# Amazon Sales Analysis | MySQL + Power BI Project |
 
 ---
 
